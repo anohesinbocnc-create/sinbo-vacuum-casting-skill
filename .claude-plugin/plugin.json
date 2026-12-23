@@ -1,0 +1,12 @@
+{
+  "name": "sinbo-vacuum-casting",
+  "description": "Sinbo Precision vacuum casting DFM skill for RTV silicone mold + PU parts: 12-point quick screen, VC-01..VC-14 rule book, PU resin and master tables, zero-dependency calculator (wall, draft, shrink, size).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dongguan SINBO Precision Mechanical Co.,Ltd.",
+    "url": "https://sinbo-machining.com"
+  },
+  "homepage": "https://github.com/anohesinbocnc-create/sinbo-vacuum-casting-skill",
+  "license": "MIT",
+  "keywords": ["vacuum-casting", "rtv", "silicone-mold", "polyurethane", "prototype", "dfm"]
+}
